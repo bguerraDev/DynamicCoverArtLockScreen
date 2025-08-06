@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DynamicCoverArtLockScreen</string>
+    <string name="enable_dynamic_cover_art_lockscreen">Enable dynamic cover art lockscreen</string>
+    <string name="seleccionar_fondo_de_pantalla_original">Seleccionar fondo de pantalla original</string>
+    <string name="image_view_description">Fondo de pantalla</string>
+    <string name="vincular_con_spotify">Vincular con Spotify</string>
+    <string name="estado_de_spotify_desconocido">Estado de Spotify: Desconocido</string>
+    <string name="estado_de_spotify">Estado de Spotify: %1$s</string>
+</resources>

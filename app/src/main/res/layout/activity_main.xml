@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="32dp">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConnectSpotify"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/vincular_con_spotify"
+        app:icon="@drawable/ic_spotify_logo"
+        app:iconGravity="textStart"
+        app:iconPadding="8dp"
+        android:layout_marginTop="16dp"/>
+
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchEnable"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/enable_dynamic_cover_art_lockscreen"/>
+
+    <Button
+        android:id="@+id/btnSelectWallpaper"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/seleccionar_fondo_de_pantalla_original"/>
+
+    <ImageView
+        android:id="@+id/previewImage"
+        android:layout_width="200dp"
+        android:layout_height="400dp"
+        android:contentDescription="@string/image_view_description"
+        android:scaleType="centerCrop"
+        android:layout_marginTop="16dp"/>
+
+    <!-- En activity_main.xml -->
+    <TextView
+        android:id="@+id/tvSpotifyTokenStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/estado_de_spotify_desconocido"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

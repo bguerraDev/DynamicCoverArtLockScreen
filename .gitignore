@@ -1,0 +1,92 @@
+# === ANDROID / INTELLIJ ===
+
+\*.iml
+.gradle
+/local.properties
+/.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS\_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+output.json
+
+# === KOTLIN ===
+
+\*.class
+\*.kt.bak
+\*.kts.bak
+
+# === COMPOSE / RENDERED FILES ===
+
+\*\*/composePreview/
+\*\*/\*.preview\.png
+
+# === OS & MISC ===
+
+Thumbs.db
+\*.log
+\*.hprof
+
+# === GRADLE WRAPPER ===
+
+/gradle-wrapper.jar
+/gradle-wrapper.properties
+/gradlew
+/gradlew\.bat
+/gradle/
+
+# === SIGNING CONFIG / API KEYS ===
+
+\*.jks
+\*.keystore
+\*.pem
+\*.p12
+\*.key
+\*.der
+
+# === IDE FOLDERS ===
+
+/.vscode
+/.idea/modules/
+
+# === BACKUPS ===
+
+\*.bak
+
+# === BUILD OUTPUT ===
+
+/build/
+\*/build/
+
+# === TEST OUTPUT ===
+
+/test-results
+/test-output
+
+# === MACOS ===
+
+.AppleDouble
+.LSOverride
+Icon
+
+# === WINDOWS ===
+
+Desktop.ini
+\$RECYCLE.BIN/
+
+# === LINUX ===
+
+*\~
+.nfs*
+
+# === COVER ART / TEMP ===
+
+cover\_temp/
+.cache\_coverart/
