@@ -15,7 +15,7 @@
 
 ---
 
-## 📸 Captura de pantalla
+## 📸 Screenshots
 
 In this section, you can see the app working in my favourite music:
 
